@@ -1,5 +1,5 @@
 # The Mapex Bannable Offenses
-## X-RAY HACKING
+## X-Ray Hacking
 - First: 3 days
 - Second: 7 days
 - Third: 30 days
